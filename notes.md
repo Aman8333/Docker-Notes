@@ -654,5 +654,16 @@ docker volume inspect my-volume   # Inspect volume
 docker volume rm my-volume        # Remove volume
 docker volume prune               # Remove unused volumes
 
+Attach volume:
+docker run -v myvolume:/app/data nginx
+
+Types of Storage:
+1. Volume     -> Docker managed storage.
+2. Bind Mount -> Host directory mapped to container.
+3. tmpfs      -> Temporary RAM storage.
+
+Syntax of Docker Bind Mount:
+docker run -d -v <host_path>:<container_path> <image_name> //
+
 
 -----------------------------  ------------------------------------------ --------------------------------- -------------------------
